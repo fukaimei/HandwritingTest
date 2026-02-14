@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/color_ffffff"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_stylus_only"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="开启只允许手写笔手写" />
+
+            <Button
+                android:id="@+id/btn_canvas_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="画布背景颜色（白色）" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_pen_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="笔迹颜色（黑色）" />
+
+            <Button
+                android:id="@+id/btn_brush_type"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="笔锋类型（普通笔）" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_pen_size"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="笔锋大小（5f）" />
+
+            <Button
+                android:id="@+id/btn_eraser_mode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="开启橡皮擦" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_eraser_size"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="橡皮擦大小（15f）" />
+
+            <Button
+                android:id="@+id/btn_lasso_mode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="开启圈除笔迹" />
+
+            <Button
+                android:id="@+id/btn_undo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="撤回上一笔" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_redo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="恢复上一笔" />
+
+            <Button
+                android:id="@+id/btn_save_handwriting"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="保存笔迹" />
+
+            <Button
+                android:id="@+id/btn_clear_handwriting"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="清空笔迹" />
+
+        </LinearLayout>
+
+        <com.fkm.handwritingtest.HandwritingView
+            android:id="@+id/handwriting_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </LinearLayout>
+
+</layout>

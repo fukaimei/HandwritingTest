@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_theme">@color/color_ff1678ff</color>
+    <color name="color_ff1678ff">#FF1678FF</color>
+
+    <color name="color_ffffff">#FFFFFF</color>
+
+</resources>
